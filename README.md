@@ -80,3 +80,5 @@ The button in the corner makes it full screen. If you'd rather type, open [local
 ## Want to help?
 
 [Open an issue](https://github.com/dejesusbg/ecobot/issues) if something breaks, or make your own robot and tell me about it.
+
+[MIT license](LICENSE)
